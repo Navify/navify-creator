@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "repository": "https://github.com/navify/navify-creator.git",
+  "scripts": {
+    "build": "pnpm -r build",
+    "type-check": "pnpm -r build",
+    "creator": "node packages/navify-creator/dist/index.js",
+    "create-app": "node packages/create-navify-app/dist/index.js",
+    "create-navify-app": "node packages/create-navify-app/dist/index.js"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "license": "MIT"
+}
