@@ -1,6 +1,7 @@
 {
   "private": true,
-  "repository": "https://github.com/navify/navify-creator.git",
+  "author": "HitBoyXx23",
+  "repository": "https://github.com/Navify/navify-creator.git",
   "scripts": {
     "build": "pnpm -r build",
     "type-check": "pnpm -r build",
