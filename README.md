@@ -4,6 +4,8 @@
 
 # Navify Creator
 
+Created by [HitBoyXx23](https://github.com/HitBoyXx23).
+
 Navify Creator compiles modern TypeScript and JavaScript into Navify extensions and custom apps.
 
 ## Features
